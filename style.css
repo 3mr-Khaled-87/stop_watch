@@ -1,0 +1,59 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.main{
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    padding: 100px;
+    
+}
+
+#stop-watch{
+    width: 30%;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 1px 1px 10px gray;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+#stop-watch h3{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-shadow: 3px 3px 10px gray;
+}
+
+#stop-watch .time{
+    display: flex;
+    gap: 3px;
+    font-size: 22px;
+}
+
+#stop-watch .start{
+    display: flex;
+    gap: 15px;
+}
+
+#stop-watch .start button{
+    outline: none;
+    background-color: transparent;
+    color: white;
+    padding: 10px 20px;
+    border:1px solid white;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+}
+#stop-watch .start .reset ,
+#stop-watch .start .stop{
+    display:none ;
+}
